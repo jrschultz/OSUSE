@@ -163,3 +163,5 @@ sudo zypper in fetchmsttfonts
 
 👣SimpleWeather
 
+Booya!
+
