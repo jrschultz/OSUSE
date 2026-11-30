@@ -110,6 +110,20 @@ sudo firewall-cmd --list-ports
 sudo firewall-cmd --reload
 ```
 
+## 🖨️ PRINTER
+
+This is for the **Brother HL-L2320D**
+
+```bash
+sudo zypper in printer-driver-brlaser
+```
+
+🔸Go to ```http://localhost:631/admin``` in a browser. 
+
+🔸**Connection:** USB (this model is USB-only — no Ethernet or Wi-Fi)
+
+🔸**Driver:** choose the Brother HL-L2320D series entry that comes from ```brlaser```
+
 ## 🔍 ICONS
 
 💫 **Refresh the icon cache:**
