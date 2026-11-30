@@ -124,6 +124,39 @@ sudo zypper in printer-driver-brlaser
 
 🔸**Driver:** choose the Brother HL-L2320D series entry that comes from ```brlaser```
 
+## 📃 SCANNER 
+
+This is for the **Brother DSmobile 620**
+
+🔸**Get the driver:** 
+
+```bash
+wget http://download.brother.com/welcome/dlf100974/libsane-dsseries-1.0.5-1.x86_64.rpm
+```
+
+🔸**Install:** 
+
+```bash
+sudo rpm -ihv --nodeps libsane-dsseries-1.0.5-1.x86_64.rpm
+```
+
+🔸**Load the module:**
+
+```bash
+sudo modprobe sg
+echo sg | sudo tee /etc/modules-load.d/sg.conf	
+```
+
+🔸**Join the group:**
+
+⚠️ **NOTE:** on OpenSUSE, the ```scanner``` group is the ```lp``` group
+
+```bash
+sudo usermod -aG lp $USER
+```
+
+Reboot the machine.
+
 ## 🔍 ICONS
 
 💫 **Refresh the icon cache:**
